@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ea023/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈樞
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea023.xml
+hash: sha256:83d2ba01c9ea3998a5e159c3e681a4bca7f0f324034e63edb79d66293d807553
