@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ea023/v1
 canonical_location: https://kanripo.org/bkk/KR3ea023/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 靈樞
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ea023_001.yaml
     hash: sha256:83d2ba01c9ea3998a5e159c3e681a4bca7f0f324034e63edb79d66293d807553
 table_of_contents: []
-hash: sha256:168d40d319dd1d415c6a399fb3cfac3dd976e1c0ef706014319df2c17076c421
+hash: sha256:6df7369a67fffbd1d7eedde2b14e84840b4cef8d25b215d7bdcc94988502481a
